@@ -65,4 +65,3 @@ http://localhost:5173
 
 👤 Author
 Krina Mevada
-Developer
